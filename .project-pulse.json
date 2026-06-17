@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "type": "app/site",
+  "usable_state": "This repo is done when Project Pulse can scan configured local Git repos read-only, serve a local decision dashboard, preserve Project Pulse-owned workflow state, and document plus scaffold scanner-friendly repo metadata on request.",
+  "status": "active",
+  "priority": "active",
+  "completion": 88,
+  "done_criteria": [
+    {
+      "id": "readonly-scanner",
+      "label": "Scanner reads configured repos without modifying them",
+      "status": "done"
+    },
+    {
+      "id": "local-dashboard",
+      "label": "Local dashboard serves list and detail views with explainable recommendations",
+      "status": "done"
+    },
+    {
+      "id": "workflow-overrides",
+      "label": "Dashboard saves Project Pulse-owned workflow overrides without writing to scanned repos",
+      "status": "done"
+    },
+    {
+      "id": "history-trends",
+      "label": "Scanner writes compact history snapshots and dashboard shows trend signals",
+      "status": "done"
+    },
+    {
+      "id": "repo-metadata-guidance",
+      "label": "Repo metadata guide and examples document scanner-friendly .project-pulse.json and PROJECT_STATUS.md files",
+      "status": "done"
+    },
+    {
+      "id": "metadata-init-command",
+      "label": "Project Pulse can preview and create missing repo metadata on request via applet, server, and dashboard",
+      "status": "done"
+    },
+    {
+      "id": "metadata-readiness-single-source",
+      "label": "Scanner and initializer classify metadata readiness from one shared module, guarded by a parity test",
+      "status": "done"
+    },
+    {
+      "id": "public-release",
+      "label": "Current tree is ready for a first public release without committing generated local state",
+      "status": "in_progress"
+    }
+  ],
+  "next_steps": [
+    "Confirm the intended public release Git history shape and that generated local data/ state stays ignored before any first push.",
+    "Consider the remaining dashboard polish items: a post-create affordance to reveal created files, and an optional batch preview-only mode.",
+    "Keep the recommendation engine parity (Get-Recommendation vs recommend.js) in sync as triage rules evolve."
+  ],
+  "blockers": []
+}

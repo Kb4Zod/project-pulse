@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "type": "cli/tool",
+  "usable_state": "The CLI scans configured repos and generates a useful local dashboard for choosing what to work on next.",
+  "status": "active",
+  "priority": "next",
+  "completion": 60,
+  "done_criteria": [
+    {
+      "id": "scan-readonly",
+      "label": "Scanner reads repos without modifying them",
+      "status": "done"
+    },
+    {
+      "id": "detail-view",
+      "label": "Dashboard has click-through repo detail views",
+      "status": "todo"
+    },
+    {
+      "id": "overrides",
+      "label": "Dashboard saves Project Pulse-owned overrides",
+      "status": "todo"
+    }
+  ],
+  "next_steps": [
+    "Add Project Pulse-owned overrides file.",
+    "Add repo detail view."
+  ],
+  "blockers": []
+}

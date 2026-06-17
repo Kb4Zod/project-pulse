@@ -1,0 +1,29 @@
+{
+  "roots": [
+    "C:\\Path\\To\\Repos"
+  ],
+  "outputJson": "data\\project-pulse.json",
+  "outputHtml": "site\\project-pulse.html",
+  "repoIndexJson": "data\\repo-index.json",
+  "overridesJson": "data\\project-overrides.json",
+  "historyDirectory": "data\\history",
+  "historyRetentionDays": 90,
+  "maxTodoFiles": 80,
+  "maxTodosPerRepo": 20,
+  "maxReadmeCharacters": 5000,
+  "excludeDirectoryNames": [
+    ".git",
+    "node_modules",
+    "vendor",
+    "target",
+    "bin",
+    "obj",
+    ".next",
+    ".nuxt",
+    "dist",
+    "build",
+    ".venv",
+    "venv",
+    "__pycache__"
+  ]
+}

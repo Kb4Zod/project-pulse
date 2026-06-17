@@ -1,0 +1,21 @@
+# Generated scan outputs
+data/project-pulse.json
+site/project-pulse.html
+
+# Local dashboard state
+project-pulse.config.local.json
+data/project-overrides.json
+data/repo-index.json
+data/history/
+
+# Logs and transient files
+*.log
+*.tmp
+
+# Editor/OS noise
+.DS_Store
+Thumbs.db
+.claude/
+
+# Internal/process docs kept locally but not published
+NonPublicDocs/

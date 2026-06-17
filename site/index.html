@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Pulse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand">
+      <svg class="pulse-line" viewBox="0 0 120 32" aria-hidden="true">
+        <polyline points="0,16 28,16 36,16 42,4 50,28 56,10 60,16 120,16" />
+      </svg>
+      <div>
+        <h1>Project Pulse</h1>
+        <p class="tagline">Read-only triage across your repos. Decide, don't browse.</p>
+      </div>
+    </div>
+    <div class="masthead-right">
+      <div class="scan-meta" id="scanMeta"></div>
+      <button class="btn-refresh" id="refresh" type="button">Rescan</button>
+    </div>
+  </header>
+
+  <section class="triage" id="triage" aria-label="Where to spend time next"></section>
+
+  <main>
+    <section class="panel roster" aria-label="Repo roster">
+      <nav class="chips" id="chips" aria-label="Filter by recommendation"></nav>
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Search repos, paths, notes…  ( / )" autocomplete="off">
+        <select id="sort" aria-label="Sort order"></select>
+      </div>
+      <div class="toolbar-extra">
+        <select id="typeFilter" aria-label="Filter by type"></select>
+        <select id="priorityFilter" aria-label="Filter by priority"></select>
+        <select id="dirtyFilter" aria-label="Filter by working tree"></select>
+        <select id="metadataFilter" aria-label="Filter by metadata readiness"></select>
+        <select id="ignoredFilter" aria-label="Ignored visibility"></select>
+      </div>
+      <div class="repo-list" id="repoList"></div>
+      <p class="kbd-hint"><kbd>j</kbd>/<kbd>k</kbd> or <kbd>↑</kbd>/<kbd>↓</kbd> move &nbsp;·&nbsp; <kbd>/</kbd> search</p>
+    </section>
+    <section class="panel detail" id="detail" aria-label="Repo detail"></section>
+  </main>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
